@@ -8,6 +8,7 @@ data/raw/messy_cafe_sales.csv - original dirty data (533 rows)
 data/cleaned/cleaned_cafe_sales.xlsx - cleaned data
 
 # Problems Fixed
+
 1. Missing values (NA, N/A, UNKNOWN, null, blanks)
 2. Duplicate records
 3. Wrong data types (text in Quantity, Price, Total, Date)
@@ -15,6 +16,7 @@ data/cleaned/cleaned_cafe_sales.xlsx - cleaned data
 5. Mixed date formats
 
 # Steps Done in Excel
+
 1. Trimmed spaces using TRIM and CLEAN
 2. Replaced placeholders with blanks using Find & Replace
 3. Standardized text using PROPER and Find & Replace
