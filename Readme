@@ -1,13 +1,13 @@
-# Cafe Sales Data Cleaning (Excel)
+## Cafe Sales Data Cleaning (Excel)
 
 Cleaning a messy cafe sales dataset using Microsoft Excel.
 
-# Files
+## Files
 
 data/raw/messy_cafe_sales.csv - original dirty data (533 rows)
 data/cleaned/cleaned_cafe_sales.xlsx - cleaned data
 
-# Problems Fixed
+## Problems Fixed
 
 1. Missing values (NA, N/A, UNKNOWN, null, blanks)
 2. Duplicate records
@@ -15,7 +15,7 @@ data/cleaned/cleaned_cafe_sales.xlsx - cleaned data
 4. Inconsistent values (coffee, COFFEE, In Store, IN-STORE, etc.)
 5. Mixed date formats
 
-# Steps Done in Excel
+## Steps Done in Excel
 
 1. Trimmed spaces using TRIM and CLEAN
 2. Replaced placeholders with blanks using Find & Replace
