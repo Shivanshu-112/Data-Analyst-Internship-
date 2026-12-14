@@ -1,0 +1,258 @@
+﻿Transaction_ID,Item,Quantity,Price_Per_Unit,Total_Spent,Payment_Method,Location,Transaction_Date
+TXN_1319,Pizza,5,250,1250,Credit Card,Take Away,21-08-2023
+TXN_1297,Coffee,3,120,360,Cash,Take Away,09-10-2023
+TXN_1127,Cake,5,200,1000,Cash,Take Away,24-09-2023
+TXN_1336,Pizza,1,250,250,Credit Card,In-Store,30-10-2023
+TXN_1130,Cake,4,200,800,Credit Card,Online,30-05-2023
+TXN_1453,Coffee,1,120,120,Cash,In-Store,19-04-2023
+TXN_1069,Sandwich,2,150,300,Cash,Take Away,22-02-2023
+TXN_1019,Sandwich,4,150,600,Credit Card,Online,13-01-2023
+TXN_1125,Sandwich,5,150,750,Credit Card,Online,05-12-2023
+TXN_1363,Salad,4,160,640,Cash,In-Store,05-01-2023
+TXN_1099,Cake,4,200,800,Card,Online,14-09-2023
+TXN_1418,Coffee,2,120,240,Cash,In-Store,17-09-2023
+TXN_1400,Juice,4,100,400,Credit Card,In-Store,30-04-2023
+TXN_1480,Sandwich,5,150,750,Card,Take Away,18-05-2023
+TXN_1236,Coffee,4,120,480,Card,In-Store,07-10-2023
+TXN_1076,Salad,2,160,320,Cash,Online,01-10-2023
+TXN_1390,Coffee,2,120,240,Cash,In-Store,31-08-2023
+TXN_1369,Cake,3,200,600,Card,In-Store,26-10-2023
+TXN_1062,Pizza,2,250,500,Digital Wallet,In-Store,12-10-2023
+TXN_1348,Juice,1,100,100,Card,In-Store,30-04-2023
+TXN_1228,Burger,3,180,540,Digital Wallet,In-Store,02-10-2023
+TXN_1446,Coffee,4,120,480,Cash,In-Store,07-08-2023
+TXN_1027,Sandwich,2,150,300,Digital Wallet,Take Away,16-07-2023
+TXN_1337,Burger,4,180,720,Card,Take Away,14-10-2023
+TXN_1345,Sandwich,4,150,600,Digital Wallet,Online,12-11-2023
+TXN_1270,Cake,4,200,800,Digital Wallet,Take Away,05-04-2023
+TXN_1114,Juice,5,100,500,Credit Card,Take Away,11-09-2023
+TXN_1432,Cake,4,150,600,Card,Take Away,10-08-2023
+TXN_1354,Juice,5,100,500,Digital Wallet,In-Store,19-07-2023
+TXN_1182,Sandwich,5,150,750,Cash,In-Store,01-05-2023
+TXN_1272,Burger,2,180,360,Digital Wallet,Take Away,07-04-2023
+TXN_1061,Cake,4,200,800,Cash,In-Store,20-08-2023
+TXN_1378,Coffee,5,120,600,UPI,Take Away,24-06-2023
+TXN_1470,Burger,3,180,540,Digital Wallet,Take Away,15-07-2023
+TXN_1387,Salad,3,160,480,UPI,In-Store,01-05-2023
+TXN_1131,Juice,5,100,500,UPI,In-Store,19-01-2023
+TXN_1075,Coffee,3,120,360,Digital Wallet,Take Away,13-11-2023
+TXN_1224,Burger,1,180,180,Digital Wallet,Take Away,21-04-2023
+TXN_1185,Pizza,5,250,1250,UPI,Take Away,06-03-2023
+TXN_1438,Burger,4,180,720,Cash,In-Store,27-01-2023
+TXN_1166,Sandwich,1,150,150,Credit Card,In-Store,27-09-2023
+TXN_1053,Tea,3,80,240,Digital Wallet,Take Away,17-06-2023
+TXN_1141,Tea,2,80,160,Cash,Online,30-07-2023
+TXN_1371,Sandwich,1,150,150,UPI,Take Away,12-06-2023
+TXN_1462,Cake,1,200,200,Cash,In-Store,02-04-2023
+TXN_1264,Salad,5,160,800,Cash,Take Away,12-04-2023
+TXN_1151,Coffee,3,120,360,Credit Card,In-Store,08-12-2023
+TXN_1012,Tea,4,80,320,Cash,Take Away,09-10-2023
+TXN_1395,Cake,3,200,600,Digital Wallet,Take Away,03-06-2023
+TXN_1476,Tea,4,80,320,Cash,Take Away,08-01-2023
+TXN_1315,Cake,1,200,200,Credit Card,Online,14-04-2023
+TXN_1150,Tea,5,80,400,UPI,In-Store,15-04-2023
+TXN_1225,Cake,4,200,800,Credit Card,In-Store,17-07-2023
+TXN_1445,Cake,3,200,600,Card,Take Away,27-05-2023
+TXN_1136,Burger,5,180,900,Digital Wallet,In-Store,30-10-2023
+TXN_1254,Pizza,4,250,1000,UPI,Take Away,01-01-2023
+TXN_1464,Tea,2,80,160,Digital Wallet,In-Store,12-07-2023
+TXN_1173,Juice,3,100,300,Cash,In-Store,06-04-2023
+TXN_1285,Pizza,4,250,1000,Cash,Online,31-07-2023
+TXN_1466,Salad,3,160,480,Credit Card,Online,22-12-2023
+TXN_1252,Coffee,1,120,120,UPI,Online,02-07-2023
+TXN_1356,Burger,5,180,900,UPI,In-Store,03-06-2023
+TXN_1253,Salad,4,160,640,UPI,Take Away,14-10-2023
+TXN_1396,Sandwich,4,150,600,Credit Card,In-Store,20-04-2023
+TXN_1105,Burger,2,180,360,Credit Card,Online,01-08-2023
+TXN_1128,Salad,1,160,160,Cash,Take Away,03-11-2023
+TXN_1118,Juice,3,100,300,Credit Card,Take Away,20-03-2023
+TXN_1341,Tea,4,80,320,Credit Card,Online,24-08-2023
+TXN_1004,Tea,5,80,400,UPI,Take Away,22-11-2023
+TXN_1377,Juice,3,100,300,Digital Wallet,In-Store,17-12-2023
+TXN_1409,Pizza,2,250,500,UPI,Take Away,16-08-2023
+TXN_1492,Sandwich,3,150,450,Digital Wallet,In-Store,09-01-2023
+TXN_1171,Juice,2,100,200,Credit Card,Take Away,28-01-2023
+TXN_1241,Burger,3,180,540,UPI,Take Away,16-06-2023
+TXN_1153,Cake,5,200,1000,Cash,Take Away,02-01-2023
+TXN_1338,Burger,4,180,720,Credit Card,In-Store,04-02-2023
+TXN_1397,Sandwich,4,150,600,Digital Wallet,Take Away,31-12-2023
+TXN_1304,Juice,4,100,400,Card,Take Away,02-05-2023
+TXN_1178,Pizza,1,250,250,Cash,In-Store,22-06-2023
+TXN_1112,Tea,1,80,80,Digital Wallet,Online,05-12-2023
+TXN_1042,Salad,3,160,480,Cash,Take Away,03-04-2023
+TXN_1177,Juice,3,100,300,Card,In-Store,16-07-2023
+TXN_1416,Coffee,4,120,480,Digital Wallet,Take Away,22-09-2023
+TXN_1090,Sandwich,3,150,450,Credit Card,Take Away,26-03-2023
+TXN_1295,Juice,1,100,100,Digital Wallet,Online,03-11-2023
+TXN_1215,Burger,2,180,360,Digital Wallet,Online,28-02-2023
+TXN_1088,Sandwich,3,150,450,Credit Card,Take Away,18-09-2023
+TXN_1110,Tea ,4,80,320,Cash,Take Away,17-01-2023
+TXN_1408,Salad,4,160,640,Credit Card,In-Store,03-10-2023
+TXN_1276,Salad,4,160,640,UPI,In-Store,16-02-2023
+TXN_1376,Tea,5,80,400,Credit Card,Take Away,11-05-2023
+TXN_1308,Sandwich,1,150,150,Cash,In-Store,23-12-2023
+TXN_1108,Tea ,5,80,400,Credit Card,In-Store,17-08-2023
+TXN_1116,Cake,4,200,800,Cash,In-Store,17-04-2023
+TXN_1392,Coffee,5,120,600,Cash,Take Away,01-06-2023
+TXN_1474,Pizza,2,250,500,Cash,Take Away,14-12-2023
+TXN_1426,Tea,3,80,240,Cash,Take Away,14-09-2023
+TXN_1071,Juice,4,100,400,Cash,Take Away,25-10-2023
+TXN_1018,Juice,2,100,200,Credit Card,Online,22-01-2023
+TXN_1488,Pizza,4,250,1000,Credit Card,Take Away,19-11-2023
+TXN_1318,Tea,5,80,400,Card,Online,05-07-2023
+TXN_1465,Burger,5,180,900,Cash,Online,30-03-2023
+TXN_1451,Juice,5,100,500,Cash,Take Away,02-08-2023
+TXN_1223,Sandwich,4,150,600,Cash,Take Away,12-01-2023
+TXN_1328,Tea,2,80,160,Credit Card,Take Away,23-08-2023
+TXN_1444,Coffee,1,120,120,UPI,In-Store,09-09-2023
+TXN_1246,Salad,4,160,640,Cash,Online,06-03-2023
+TXN_1499,Tea ,5,80,400,Digital Wallet,In-Store,08-07-2023
+TXN_1016,Coffee,5,120,600,Digital Wallet,In-Store,03-06-2023
+TXN_1009,Sandwich,3,150,450,Cash,Take Away,28-09-2023
+TXN_1146,Sandwich,2,150,300,Digital Wallet,In-Store,05-02-2023
+TXN_1280,Coffee,5,120,600,Credit Card,In-Store,05-11-2023
+TXN_1343,Tea,3,80,240,Cash,Take Away,23-01-2023
+TXN_1440,Cake,4,200,800,Cash,Take Away,23-04-2023
+TXN_1479,Pizza,2,250,500,Cash,In-Store,25-07-2023
+TXN_1010,Cake,1,200,200,Cash,Take Away,06-02-2023
+TXN_1463,Juice,1,100,100,Digital Wallet,Online,09-03-2023
+TXN_1176,Burger,5,180,900,Digital Wallet,In-Store,23-08-2023
+TXN_1169,Tea,1,80,80,Card,Take Away,25-01-2023
+TXN_1222,Coffee,5,120,600,Digital Wallet,Take Away,13-03-2023
+TXN_1271,Sandwich,5,150,750,Credit Card,In-Store,22-03-2023
+TXN_1093,Tea,3,80,240,Credit Card,In-Store,04-05-2023
+TXN_1415,Tea,1,80,80,Cash,Online,14-10-2023
+TXN_1274,Pizza,4,250,1000,Cash,Online,07-05-2023
+TXN_1458,Tea,2,80,160,Credit Card,Online,10-01-2023
+TXN_1239,Sandwich,4,150,600,Cash,Take Away,05-01-2023
+TXN_1179,Juice,4,100,400,Cash,In-Store,22-09-2023
+TXN_1389,Tea,2,80,160,UPI,In-Store,19-11-2023
+TXN_1115,Juice,4,100,400,Digital Wallet,Take Away,13-10-2023
+TXN_1038,Burger,1,180,180,UPI,Online,08-05-2023
+TXN_1193,Tea,1,80,80,Digital Wallet,In-Store,21-10-2023
+TXN_1351,Sandwich,5,150,750,Digital Wallet,Take Away,04-12-2023
+TXN_1441,Pizza,4,250,1000,Digital Wallet,In-Store,14-12-2023
+TXN_1179,Juice,4,100,400,Cash,In-Store,22-09-2023
+TXN_1403,Juice,2,100,200,Credit Card,Take Away,31-01-2023
+TXN_1022,Pizza,5,250,1250,Credit Card,Take Away,06-10-2023
+TXN_1135,Tea,5,80,400,Credit Card,In-Store,22-02-2023
+TXN_1263,Juice,4,100,400,UPI,In-Store,01-11-2023
+TXN_1391,Salad,5,160,800,Cash,Take Away,16-12-2023
+TXN_1210,Tea ,4,80,320,Cash,In-Store,05-12-2023
+TXN_1472,Burger,1,180,180,UPI,Take Away,20-02-2023
+TXN_1347,Sandwich,1,150,150,Credit Card,Take Away,12-12-2023
+TXN_1064,Sandwich,3,150,450,Credit Card,In-Store,26-12-2023
+TXN_1132,Tea,3,80,240,Card,In-Store,24-04-2023
+TXN_1236,Coffee,4,120,480,Card,In-Store,07-10-2023
+TXN_1037,Sandwich,4,150,600,Digital Wallet,In-Store,22-02-2023
+TXN_1046,Burger,5,180,900,Card,Online,24-10-2023
+TXN_1181,Tea,3,80,240,Cash,Take Away,15-01-2023
+TXN_1296,Salad,2,160,320,Credit Card,In-Store,16-04-2023
+TXN_1035,Cake,3,200,600,Credit Card,Take Away,06-12-2023
+TXN_1361,Cake,4,200,800,Credit Card,Take Away,22-04-2023
+TXN_1152,Coffee,3,120,360,UPI,In-Store,08-08-2023
+TXN_1087,Salad,2,160,320,Credit Card,Take Away,04-03-2023
+TXN_1493,Juice,3,100,300,Credit Card,Take Away,17-03-2023
+TXN_1045,Burger,4,180,720,UPI,Take Away,05-09-2023
+TXN_1281,Burger,3,180,540,Credit Card,Online,08-07-2023
+TXN_1404,Juice,1,100,100,Credit Card,Take Away,18-05-2023
+TXN_1031,Tea,2,80,160,Digital Wallet,In-Store,06-09-2023
+TXN_1255,Burger,3,180,540,Credit Card,In-Store,29-07-2023
+TXN_1322,Cake,1,200,200,Card,Online,30-07-2023
+TXN_1291,Salad,5,160,800,Credit Card,Online,02-07-2023
+TXN_1107,Burger,1,180,180,Credit Card,In-Store,24-11-2023
+TXN_1433,Salad,4,160,640,Cash,Take Away,25-08-2023
+TXN_1221,Burger,3,180,540,Digital Wallet,Take Away,24-10-2023
+TXN_1320,Tea,3,80,240,UPI,Take Away,27-04-2023
+TXN_1185,Pizza,5,250,1250,UPI,Take Away,06-03-2023
+TXN_1174,Juice,5,100,500,Card,In-Store,03-08-2023
+TXN_1068,Pizza,1,250,250,UPI,Take Away,12-08-2023
+TXN_1175,Sandwich,2,150,300,Cash,Take Away,09-04-2023
+TXN_1481,Cake,4,200,800,Credit Card,Take Away,07-12-2023
+TXN_1334,Coffee,1,120,120,Credit Card,In-Store,03-10-2023
+TXN_1265,Pizza,3,250,750,Cash,Online,11-01-2023
+TXN_1373,Salad,3,160,480,Card,Take Away,30-12-2023
+TXN_1073,Sandwich,3,150,450,Digital Wallet,In-Store,02-11-2023
+TXN_1399,Coffee,4,120,480,Digital Wallet,Take Away,09-04-2023
+TXN_1410,Cake,1,200,200,Cash,In-Store,04-11-2023
+TXN_1238,Juice,2,100,200,Credit Card,In-Store,03-08-2023
+TXN_1186,Pizza,3,250,750,Cash,Take Away,14-05-2023
+TXN_1457,Tea,4,80,320,UPI,Take Away,06-12-2023
+TXN_1477,Cake,2,200,400,Digital Wallet,In-Store,02-08-2023
+TXN_1077,Burger,1,180,180,Credit Card,In-Store,25-11-2023
+TXN_1384,Salad,5,160,800,UPI,In-Store,02-11-2023
+TXN_1052,Salad,3,160,480,Credit Card,Take Away,28-04-2023
+TXN_1170,Coffee,3,120,360,Cash,In-Store,11-01-2023
+TXN_1050,Juice,5,100,500,Card,In-Store,16-12-2023
+TXN_1360,Cake,1,200,200,UPI,In-Store,20-10-2023
+TXN_1067,Pizza,1,250,250,Cash,Take Away,23-07-2023
+TXN_1444,Coffee,1,120,120,UPI,In-Store,09-09-2023
+TXN_1495,Sandwich,5,150,750,Credit Card,In-Store,01-07-2023
+TXN_1432,Cake,3,200,600,Card,Take Away,10-08-2023
+TXN_1005,Cake,5,200,1000,Card,Take Away,11-06-2023
+TXN_1423,Burger,2,180,360,Card,Take Away,18-09-2023
+TXN_1025,Tea,4,80,320,UPI,Take Away,23-04-2023
+TXN_1248,Coffee,2,120,240,Cash,Take Away,22-02-2023
+TXN_1023,Coffee,3,120,360,Cash,Online,27-05-2023
+TXN_1292,Salad,4,160,640,Digital Wallet,Online,29-04-2023
+TXN_1138,Salad,4,160,640,Digital Wallet,In-Store,27-03-2023
+TXN_1472,Burger,1,180,180,UPI,Take Away,20-02-2023
+TXN_1327,Cake,2,200,400,Cash,In-Store,14-06-2023
+TXN_1104,Burger,1,180,180,Digital Wallet,In-Store,05-01-2023
+TXN_1097,Juice,5,100,500,Credit Card,In-Store,03-06-2023
+TXN_1500,Juice,5,100,500,UPI,Take Away,12-09-2023
+TXN_1306,Burger,3,180,540,Digital Wallet,Take Away,20-02-2023
+TXN_1473,Coffee,2,120,240,Digital Wallet,In-Store,12-06-2023
+TXN_1055,Pizza,5,250,1250,Credit Card,Take Away,24-04-2023
+TXN_1278,Sandwich,2,150,300,Cash,Take Away,04-02-2023
+TXN_1123,Coffee,2,120,240,UPI,In-Store,11-06-2023
+TXN_1015,Burger,4,180,720,Cash,Take Away,11-06-2023
+TXN_1172,Tea,3,80,240,UPI,In-Store,05-12-2023
+TXN_1399,Coffee,4,120,480,Digital Wallet,Take Away,09-04-2023
+TXN_1309,Juice,3,100,300,Cash,Take Away,31-01-2023
+TXN_1186,Pizza,3,250,750,Cash,Take Away,14-05-2023
+TXN_1461,Coffee,5,120,600,UPI,Take Away,13-06-2023
+TXN_1056,Juice,5,100,500,Credit Card,Online,21-03-2023
+TXN_1139,Pizza,5,250,1250,Card,In-Store,22-01-2023
+TXN_1100,Burger,5,180,900,UPI,In-Store,05-09-2023
+TXN_1028,Coffee,3,120,360,Cash,In-Store,02-06-2023
+TXN_1424,Salad,4,160,640,Digital Wallet,Take Away,31-08-2023
+TXN_1208,Coffee,5,120,600,Card,Online,05-12-2023
+TXN_1335,Salad,5,160,800,Card,Take Away,14-02-2023
+TXN_1161,Coffee,2,120,240,Cash,Take Away,21-10-2023
+TXN_1355,Cake,3,200,600,Cash,In-Store,16-05-2023
+TXN_1419,Burger,4,180,720,Credit Card,Take Away,18-06-2023
+TXN_1040,Cake,4,200,800,UPI,Take Away,28-02-2023
+TXN_1069,Sandwich,2,150,300,Cash,Take Away,22-02-2023
+TXN_1287,Sandwich,1,150,150,UPI,In-Store,11-07-2023
+TXN_1095,Juice,2,100,200,Credit Card,Online,16-05-2023
+TXN_1113,Sandwich,5,150,750,Digital Wallet,In-Store,29-05-2023
+TXN_1194,Pizza,4,250,1000,Cash,In-Store,01-03-2023
+TXN_1048,Tea ,4,80,320,Digital Wallet,Take Away,16-05-2023
+TXN_1477,Cake,2,200,400,Digital Wallet,In-Store,02-08-2023
+TXN_1117,Pizza,3,250,750,UPI,Take Away,14-05-2023
+TXN_1157,Sandwich,4,150,600,Digital Wallet,In-Store,08-02-2023
+TXN_1293,Burger,3,180,540,Digital Wallet,In-Store,06-11-2023
+TXN_1471,Sandwich,4,150,600,Cash,Take Away,20-03-2023
+TXN_1425,Tea ,3,80,240,UPI,In-Store,16-08-2023
+TXN_1365,Sandwich,1,150,150,Cash,In-Store,25-07-2023
+TXN_1449,Burger,2,180,360,Digital Wallet,In-Store,05-11-2023
+TXN_1486,Pizza,3,250,750,Digital Wallet,In-Store,05-07-2023
+TXN_1217,Juice,3,100,300,Credit Card,Take Away,04-07-2023
+TXN_1203,Burger,5,180,900,UPI,Take Away,10-06-2023
+TXN_1006,Tea,2,80,160,Cash,In-Store,18-11-2023
+TXN_1083,Coffee,3,120,360,Credit Card,Take Away,20-05-2023
+TXN_1258,Tea,5,80,400,Cash,In-Store,03-07-2023
+TXN_1089,Juice,4,100,400,Digital Wallet,In-Store,22-10-2023
+TXN_1385,Juice,4,100,400,Digital Wallet,Take Away,03-01-2023
+TXN_1310,Coffee,1,120,120,Card,In-Store,06-02-2023
+TXN_1329,Sandwich,4,150,600,Card,Take Away,27-06-2023
+TXN_1142,Tea ,1,320,320,Credit Card,Take Away,21-09-2023
+TXN_1346,Tea,3,80,240,Cash,In-Store,10-09-2023
+TXN_1013,Salad,3,160,480,UPI,Take Away,05-08-2023
+TXN_1079,Salad,4,160,640,Credit Card,In-Store,11-12-2023
+TXN_1145,Salad,1,160,160,Credit Card,Online,05-01-2023
+TXN_1375,Salad,3,160,480,Cash,In-Store,01-11-2023
+TXN_1151,Coffee,3,120,360,Credit Card,In-Store,08-12-2023
+TXN_1031,Tea,2,80,160,Digital Wallet,In-Store,06-09-2023
+TXN_1162,Salad,1,160,160,Cash,Take Away,14-02-2023
